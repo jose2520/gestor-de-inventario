@@ -1,0 +1,89 @@
+{
+  "productos": [
+    {
+      "nombre": "Auriculares inalámbricos",
+      "precio": 545958,
+      "stock": 15,
+      "descripcion": "Auriculares Bluetooth con cancelación de ruido y batería de larga duración.",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Teclado mecánico",
+      "precio": 375900,
+      "stock": 10,
+      "descripcion": "Teclado RGB con interruptores táctiles y construcción resistente."
+    },
+    {
+      "id": "3",
+      "nombre": "Monitor 24 pulgadas",
+      "precio": 835800,
+      "stock": 8,
+      "descripcion": "Monitor Full HD con panel IPS y modos de baja luz azul."
+    },
+    {
+      "id": "4",
+      "nombre": "Mouse inalámbrico",
+      "precio": 167958,
+      "stock": 22,
+      "descripcion": "Mouse ergonómico con conexión Bluetooth y sensor de alta precisión."
+    },
+    {
+      "nombre": "Webcam HD",
+      "precio": 247800,
+      "stock": 14,
+      "descripcion": "Cámara para videollamadas con micrófono integrado y enfoque automático.",
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "nombre": "Base refrigerante para laptop",
+      "precio": 125580,
+      "stock": 18,
+      "descripcion": "Soporte con doble ventilador para mantener tu portátil frío durante largas sesiones."
+    },
+    {
+      "id": "7",
+      "nombre": "Disco SSD 500GB",
+      "precio": 335958,
+      "stock": 12,
+      "descripcion": "Unidad de estado sólido con alta velocidad de lectura y escritura."
+    },
+    {
+      "id": "8",
+      "nombre": "Cargador USB-C",
+      "precio": 102900,
+      "stock": 30,
+      "descripcion": "Cargador rápido de 65W compatible con laptops y móviles."
+    },
+    {
+      "id": "9",
+      "nombre": "Auriculares gaming",
+      "precio": 457800,
+      "stock": 7,
+      "descripcion": "Audífonos con micrófono desmontable y sonido envolvente."
+    },
+    {
+      "id": "10",
+      "nombre": "Altavoz Bluetooth",
+      "precio": 230958,
+      "stock": 20,
+      "descripcion": "Altavoz portátil resistente al agua con hasta 12 horas de reproducción."
+    },
+    {
+      "id": "11",
+      "nombre": "Cámara de seguridad",
+      "precio": 499800,
+      "stock": 9,
+      "descripcion": "Cámara IP con visión nocturna y notificaciones en tiempo real."
+    },
+    {
+      "id": "12",
+      "nombre": "Soporte para monitor",
+      "precio": 186900,
+      "stock": 11,
+      "descripcion": "Soporte ajustable para un monitor con mejor ergonomía y espacio en el escritorio."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
